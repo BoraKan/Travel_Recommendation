@@ -1,0 +1,1094 @@
+City,Country,Category / Type,Average Cost / Budget Level,Season Suitability,Climate Type,Popularity Score,Average Rating
+Paris,France,city,high,all-season,mild,100,4.81
+Nice,France,beach,medium,summer,mild,87,4.72
+Lyon,France,city,medium,all-season,mild,59,4.31
+Bordeaux,France,city,medium,all-season,mild,55,4.2
+Marseille,France,beach,medium,summer,mild,76,4.53
+Strasbourg,France,city,medium,all-season,mild,45,4.08
+Cannes,France,beach,medium,summer,mild,69,4.45
+Chamonix,France,adventure,medium,summer,mild,53,4.27
+Versailles,France,historical,medium,all-season,mild,60,4.32
+Avignon,France,city,medium,all-season,mild,37,4.03
+Saint-Tropez,France,beach,medium,summer,mild,62,4.4
+Toulouse,France,nature,medium,all-season,mild,45,4.23
+Aix-en-Provence,France,city,medium,all-season,mild,45,4.03
+Lille,France,city,medium,all-season,mild,40,4.09
+Dijon,France,city,medium,all-season,mild,35,3.9
+Annecy,France,historical,medium,all-season,mild,44,4.18
+Mont Saint-Michel,France,historical,medium,all-season,mild,57,4.14
+Biarritz,France,beach,medium,summer,mild,67,4.34
+Colmar,France,city,medium,all-season,mild,45,4.15
+Antibes,France,beach,medium,summer,mild,64,4.46
+Nantes,France,city,medium,all-season,mild,44,3.87
+Reims,France,city,medium,all-season,mild,36,3.98
+Carcassonne,France,historical,medium,all-season,mild,64,4.48
+Lourdes,France,city,medium,all-season,mild,38,4.05
+Rouen,France,city,medium,all-season,mild,38,3.81
+Honfleur,France,city,medium,all-season,mild,42,4.08
+Saint-Malo,France,beach,medium,summer,mild,63,4.23
+Metz,France,city,medium,all-season,mild,35,3.97
+Grenoble,France,city,medium,all-season,mild,43,4.01
+Nancy,France,city,medium,all-season,mild,39,4.01
+Madrid,Spain,city,high,all-season,mild,100,4.84
+Barcelona,Spain,city,high,all-season,mild,91,4.63
+Seville,Spain,city,medium,all-season,mild,57,4.12
+Valencia,Spain,beach,medium,summer,mild,78,4.63
+Palma de Mallorca,Spain,city,medium,all-season,mild,52,4.24
+Granada,Spain,city,medium,all-season,mild,48,4.03
+Malaga,Spain,beach,medium,summer,mild,69,4.46
+Ibiza,Spain,beach,medium,summer,mild,64,4.25
+Bilbao,Spain,historical,medium,all-season,mild,41,4.0
+San Sebastian,Spain,city,medium,all-season,mild,43,4.08
+Cordoba,Spain,city,medium,all-season,mild,45,4.04
+Alicante,Spain,city,medium,all-season,mild,37,3.95
+Toledo,Spain,city,medium,all-season,mild,45,4.1
+Tenerife,Spain,beach,medium,summer,mild,60,4.16
+Santiago de Compostela,Spain,city,medium,all-season,mild,40,3.86
+Zaragoza,Spain,city,medium,all-season,mild,36,3.77
+Cadiz,Spain,city,medium,all-season,mild,35,3.84
+Ronda,Spain,city,medium,all-season,mild,42,4.05
+Salamanca,Spain,city,medium,all-season,mild,35,3.97
+Marbella,Spain,beach,medium,summer,mild,59,4.32
+Lanzarote,Spain,nature,medium,all-season,mild,43,4.04
+Fuerteventura,Spain,city,medium,all-season,mild,37,3.98
+Menorca,Spain,beach,medium,summer,mild,61,4.4
+Segovia,Spain,city,medium,all-season,mild,42,3.93
+Girona,Spain,city,medium,all-season,mild,37,3.83
+Burgos,Spain,city,medium,all-season,mild,42,4.07
+Avila,Spain,nature,medium,all-season,mild,44,4.25
+Cuenca,Spain,city,medium,all-season,mild,43,3.89
+Merida,Spain,nature,medium,all-season,mild,41,3.95
+New York City,United States,city,high,all-season,mild,61,4.32
+Los Angeles,United States,city,high,all-season,mild,92,4.58
+Orlando,United States,city,high,all-season,mild,87,4.47
+Las Vegas,United States,city,high,all-season,mild,92,4.65
+Miami,United States,city,high,all-season,mild,81,4.63
+San Francisco,United States,city,high,all-season,mild,80,4.47
+Chicago,United States,city,high,all-season,mild,84,4.48
+Washington D.C.,United States,city,high,all-season,mild,100,4.74
+Honolulu,United States,historical,high,all-season,mild,47,4.21
+New Orleans,United States,nature,high,all-season,mild,41,4.1
+San Diego,United States,city,high,all-season,mild,42,3.85
+Boston,United States,city,high,all-season,mild,44,4.01
+Seattle,United States,city,high,all-season,mild,38,3.81
+Austin,United States,city,high,all-season,mild,45,4.1
+Philadelphia,United States,city,high,all-season,mild,42,4.11
+Nashville,United States,historical,high,all-season,mild,44,4.14
+Denver,United States,city,high,all-season,mild,35,3.74
+Atlanta,United States,nature,high,all-season,mild,45,4.21
+Key West,United States,beach,high,summer,mild,46,4.25
+Maui,United States,historical,high,all-season,mild,45,4.04
+Portland,United States,city,high,all-season,mild,40,3.97
+Savannah,United States,city,high,all-season,mild,40,4.04
+Charleston,United States,nature,high,all-season,mild,47,4.21
+Santa Monica,United States,historical,high,all-season,mild,39,3.92
+Aspen,United States,city,high,all-season,mild,39,3.94
+Sedona,United States,city,high,all-season,mild,44,4.15
+Santa Fe,United States,city,high,all-season,mild,41,3.89
+Yellowstone,United States,city,high,all-season,mild,36,3.78
+Yosemite,United States,city,high,all-season,mild,35,3.85
+Grand Canyon,United States,nature,high,all-season,mild,55,4.22
+Beijing,China,city,high,all-season,mild,90,4.61
+Shanghai,China,city,medium,all-season,mild,62,4.14
+Xi'an,China,city,medium,all-season,mild,51,4.02
+Guilin,China,city,medium,all-season,mild,50,4.03
+Chengdu,China,city,medium,all-season,mild,54,4.17
+Hangzhou,China,city,medium,all-season,mild,53,4.12
+Suzhou,China,city,medium,all-season,mild,51,3.99
+Shenzhen,China,city,medium,all-season,mild,46,3.93
+Guangzhou,China,city,medium,all-season,mild,39,3.88
+Lhasa,China,city,medium,all-season,mild,45,4.17
+Lijiang,China,city,medium,all-season,mild,45,3.97
+Sanya,China,city,medium,all-season,mild,35,4.03
+Zhangjiajie,China,city,medium,all-season,mild,44,4.12
+Chongqing,China,nature,medium,all-season,mild,47,4.18
+Nanjing,China,city,medium,all-season,mild,39,4.01
+Kunming,China,city,medium,all-season,mild,36,3.87
+Harbin,China,historical,medium,all-season,mild,41,3.97
+Qingdao,China,city,medium,all-season,mild,36,3.84
+Xiamen,China,city,medium,all-season,mild,36,3.96
+Tianjin,China,city,medium,all-season,mild,44,4.07
+Wuhan,China,city,medium,all-season,mild,36,3.9
+Macau,China,historical,medium,all-season,mild,45,4.13
+Hong Kong,China,city,medium,all-season,mild,71,4.27
+Dali,China,city,medium,all-season,mild,44,4.01
+Luoyang,China,city,medium,all-season,mild,35,4.01
+Huangshan,China,city,medium,all-season,mild,42,4.14
+Yangshuo,China,historical,medium,all-season,mild,46,4.14
+Kashgar,China,city,medium,all-season,mild,39,4.04
+Dunhuang,China,city,medium,all-season,mild,36,3.94
+Rome,Italy,historical,high,all-season,mild,100,4.89
+Venice,Italy,historical,high,all-season,mild,100,4.95
+Florence,Italy,historical,high,all-season,mild,100,4.85
+Milan,Italy,city,medium,all-season,mild,87,4.66
+Naples,Italy,city,medium,all-season,mild,54,4.05
+Verona,Italy,city,medium,all-season,mild,53,4.12
+Turin,Italy,city,medium,all-season,mild,45,3.97
+Bologna,Italy,city,medium,all-season,mild,45,3.95
+Pisa,Italy,nature,medium,all-season,mild,47,4.25
+Amalfi,Italy,beach,medium,summer,mild,63,4.23
+Cinque Terre,Italy,beach,medium,summer,mild,68,4.54
+Siena,Italy,city,medium,all-season,mild,37,3.9
+Palermo,Italy,city,medium,all-season,mild,43,3.96
+Genoa,Italy,historical,medium,all-season,mild,49,4.26
+Sorrento,Italy,city,medium,all-season,mild,37,3.95
+Como,Italy,historical,medium,all-season,mild,44,4.18
+Positano,Italy,beach,medium,summer,mild,63,4.36
+Capri,Italy,beach,medium,summer,mild,62,4.44
+Rimini,Italy,nature,medium,all-season,mild,43,4.16
+Syracuse,Italy,city,medium,all-season,mild,35,3.8
+Lucca,Italy,city,medium,all-season,mild,37,3.93
+Bergamo,Italy,nature,medium,all-season,mild,47,4.28
+Bari,Italy,city,medium,all-season,mild,36,3.94
+Catania,Italy,city,medium,all-season,mild,37,3.77
+Ravenna,Italy,historical,medium,all-season,mild,48,4.06
+Padua,Italy,city,medium,all-season,mild,44,3.97
+Trieste,Italy,historical,medium,all-season,mild,43,4.07
+Parma,Italy,nature,medium,all-season,mild,42,4.12
+Lecce,Italy,historical,medium,all-season,mild,47,4.24
+Matera,Italy,city,medium,all-season,mild,42,3.84
+Istanbul,Turkey,historical,high,all-season,mild,100,4.81
+Antalya,Turkey,beach,medium,summer,mild,83,4.74
+Mugla,Turkey,beach,medium,summer,mild,84,4.52
+Bodrum,Turkey,beach,medium,summer,mild,78,4.7
+Fethiye,Turkey,beach,medium,summer,mild,76,4.51
+Marmaris,Turkey,beach,medium,summer,mild,68,4.37
+Izmir,Turkey,nature,medium,all-season,mild,53,4.15
+Cappadocia,Turkey,nature,medium,all-season,mild,63,4.38
+Goreme,Turkey,nature,medium,all-season,mild,55,4.12
+Ankara,Turkey,city,medium,all-season,mild,63,4.35
+Trabzon,Turkey,historical,medium,all-season,mild,49,4.04
+Alanya,Turkey,beach,medium,summer,mild,64,4.41
+Kusadasi,Turkey,beach,medium,summer,mild,68,4.46
+Kas,Turkey,beach,medium,summer,mild,59,4.31
+Pamukkale,Turkey,nature,medium,all-season,mild,52,4.13
+Konya,Turkey,historical,medium,all-season,mild,60,4.46
+Bursa,Turkey,historical,medium,all-season,mild,46,4.27
+Gaziantep,Turkey,historical,medium,all-season,mild,63,4.45
+Sanliurfa,Turkey,historical,medium,all-season,mild,57,4.2
+Mardin,Turkey,historical,medium,all-season,mild,63,4.23
+Canakkale,Turkey,historical,medium,all-season,mild,55,4.3
+Rize,Turkey,nature,medium,all-season,mild,44,4.21
+Kars,Turkey,city,medium,all-season,mild,42,3.97
+Nevsehir,Turkey,city,medium,all-season,mild,43,3.96
+Edirne,Turkey,nature,medium,all-season,mild,41,4.14
+Eskisehir,Turkey,city,medium,all-season,mild,45,3.93
+Adana,Turkey,city,medium,all-season,mild,37,3.9
+Mersin,Turkey,beach,medium,summer,mild,66,4.36
+Datca,Turkey,beach,medium,summer,mild,61,4.37
+Didim,Turkey,beach,medium,summer,mild,65,4.31
+Mexico City,Mexico,city,high,all-season,warm,100,4.67
+Cancun,Mexico,beach,high,all-season,warm,100,4.87
+Playa del Carmen,Mexico,beach,medium,all-season,warm,80,4.62
+Tulum,Mexico,beach,medium,all-season,warm,82,4.56
+Puerto Vallarta,Mexico,city,medium,all-season,warm,47,3.92
+Cabo San Lucas,Mexico,city,medium,all-season,warm,44,4.15
+Guadalajara,Mexico,beach,medium,all-season,warm,48,4.0
+Oaxaca,Mexico,city,medium,all-season,warm,46,4.09
+Merida,Mexico,city,medium,all-season,warm,38,4.07
+San Miguel de Allende,Mexico,nature,medium,all-season,warm,48,4.19
+Cozumel,Mexico,beach,medium,all-season,warm,59,4.44
+Monterrey,Mexico,city,medium,all-season,warm,45,4.1
+Guanajuato,Mexico,city,medium,all-season,warm,44,3.91
+Puebla,Mexico,city,medium,all-season,warm,35,3.8
+Mazatlan,Mexico,nature,medium,all-season,warm,42,4.16
+Acapulco,Mexico,historical,medium,all-season,warm,41,4.2
+Sayulita,Mexico,city,medium,all-season,warm,35,3.76
+Isla Mujeres,Mexico,beach,medium,all-season,warm,42,4.07
+Chichen Itza,Mexico,city,medium,all-season,warm,35,3.78
+Tijuana,Mexico,beach,medium,all-season,warm,45,4.02
+La Paz,Mexico,beach,medium,all-season,warm,51,4.29
+Zihuatanejo,Mexico,beach,medium,all-season,warm,42,3.96
+Veracruz,Mexico,city,medium,all-season,warm,38,3.98
+San Cristobal de las Casas,Mexico,city,medium,all-season,warm,39,3.92
+Morelia,Mexico,city,medium,all-season,warm,38,3.85
+Bangkok,Thailand,city,low,all-season,warm,100,4.94
+Phuket,Thailand,beach,low,all-season,warm,82,4.53
+Chiang Mai,Thailand,beach,low,all-season,warm,75,4.59
+Pattaya,Thailand,beach,low,all-season,warm,80,4.61
+Krabi,Thailand,beach,low,all-season,warm,73,4.51
+Koh Samui,Thailand,beach,low,all-season,warm,67,4.45
+Hua Hin,Thailand,nature,low,all-season,warm,54,4.38
+Ayutthaya,Thailand,city,low,all-season,warm,45,3.96
+Chiang Rai,Thailand,beach,low,all-season,warm,48,4.17
+Koh Phi Phi,Thailand,city,low,all-season,warm,43,4.06
+Kanchanaburi,Thailand,historical,low,all-season,warm,43,4.06
+Sukhothai,Thailand,beach,low,all-season,warm,43,4.17
+Pai,Thailand,city,low,all-season,warm,42,3.98
+Koh Tao,Thailand,city,low,all-season,warm,39,3.83
+Koh Lanta,Thailand,city,low,all-season,warm,44,4.04
+Hat Yai,Thailand,beach,low,all-season,warm,44,4.09
+Surat Thani,Thailand,beach,low,all-season,warm,48,4.24
+Udon Thani,Thailand,city,low,all-season,warm,44,4.11
+Khon Kaen,Thailand,city,low,all-season,warm,44,3.96
+Nakhon Ratchasima,Thailand,city,low,all-season,warm,42,3.86
+Koh Chang,Thailand,city,low,all-season,warm,36,3.96
+Koh Lipe,Thailand,city,low,all-season,warm,43,3.99
+Koh Phangan,Thailand,city,low,all-season,warm,36,3.84
+Berlin,Germany,city,high,all-season,mild,100,4.81
+Munich,Germany,city,high,all-season,mild,100,4.82
+Hamburg,Germany,city,high,all-season,mild,57,4.29
+Frankfurt,Germany,city,high,all-season,mild,52,4.17
+Cologne,Germany,city,high,all-season,mild,48,4.13
+Heidelberg,Germany,city,high,all-season,mild,49,3.95
+Dresden,Germany,city,high,all-season,mild,46,3.99
+Nuremberg,Germany,city,high,all-season,mild,49,4.14
+Rothenburg ob der Tauber,Germany,city,high,all-season,mild,39,3.92
+Stuttgart,Germany,city,high,all-season,mild,42,4.14
+Dusseldorf,Germany,city,high,all-season,mild,41,4.12
+Leipzig,Germany,city,high,all-season,mild,35,3.94
+Bremen,Germany,city,high,all-season,mild,35,3.86
+Bonn,Germany,city,high,all-season,mild,37,3.97
+Freiburg,Germany,nature,high,all-season,mild,38,4.04
+Potsdam,Germany,city,high,all-season,mild,40,3.86
+Lubeck,Germany,city,high,all-season,mild,35,3.8
+Baden-Baden,Germany,city,high,all-season,mild,45,3.92
+Bamberg,Germany,nature,high,all-season,mild,48,4.27
+Hanover,Germany,city,high,all-season,mild,42,4.08
+Trier,Germany,city,high,all-season,mild,40,4.11
+Mainz,Germany,city,high,all-season,mild,36,3.76
+Regensburg,Germany,city,high,all-season,mild,37,4.05
+Wurzburg,Germany,city,high,all-season,mild,40,3.84
+Koblenz,Germany,city,high,all-season,mild,39,3.95
+Weimar,Germany,city,high,all-season,mild,43,3.94
+London,United Kingdom,city,high,all-season,mild,100,4.78
+Edinburgh,United Kingdom,city,high,all-season,mild,62,4.14
+Manchester,United Kingdom,city,high,all-season,mild,54,4.29
+Birmingham,United Kingdom,city,high,all-season,mild,48,3.97
+Liverpool,United Kingdom,city,high,all-season,mild,52,4.15
+Glasgow,United Kingdom,city,high,all-season,mild,43,4.1
+Oxford,United Kingdom,nature,high,all-season,mild,44,4.18
+Cambridge,United Kingdom,historical,high,all-season,mild,45,4.08
+Bath,United Kingdom,city,high,all-season,mild,39,3.87
+York,United Kingdom,city,high,all-season,mild,39,3.95
+Brighton,United Kingdom,city,high,all-season,mild,43,3.98
+Bristol,United Kingdom,city,high,all-season,mild,37,3.96
+Belfast,United Kingdom,city,high,all-season,mild,40,4.0
+Cardiff,United Kingdom,historical,high,all-season,mild,44,4.24
+Inverness,United Kingdom,city,high,all-season,mild,42,4.08
+Canterbury,United Kingdom,city,high,all-season,mild,37,3.91
+Stratford-upon-Avon,United Kingdom,historical,high,all-season,mild,42,4.04
+Newcastle,United Kingdom,city,high,all-season,mild,39,3.99
+Leeds,United Kingdom,city,high,all-season,mild,43,4.13
+Nottingham,United Kingdom,city,high,all-season,mild,40,4.07
+Aberdeen,United Kingdom,city,high,all-season,mild,39,3.94
+Windsor,United Kingdom,historical,high,all-season,mild,46,4.16
+Chester,United Kingdom,city,high,all-season,mild,39,3.88
+Durham,United Kingdom,city,high,all-season,mild,44,4.1
+St Andrews,United Kingdom,city,high,all-season,mild,41,4.1
+Tokyo,Japan,city,high,all-season,mild,100,4.84
+Kyoto,Japan,historical,high,all-season,mild,100,4.9
+Osaka,Japan,city,high,all-season,mild,89,4.55
+Hiroshima,Japan,historical,high,all-season,mild,74,4.6
+Nara,Japan,historical,high,all-season,mild,74,4.54
+Sapporo,Japan,city,high,all-season,mild,52,4.21
+Fukuoka,Japan,nature,high,all-season,mild,47,4.14
+Kanazawa,Japan,city,high,all-season,mild,46,4.08
+Hakone,Japan,city,high,all-season,mild,44,3.91
+Kobe,Japan,city,high,all-season,mild,38,3.85
+Nagoya,Japan,city,high,all-season,mild,36,4.01
+Nikko,Japan,city,high,all-season,mild,41,4.05
+Okinawa,Japan,city,high,all-season,mild,36,3.83
+Takayama,Japan,city,high,all-season,mild,36,4.01
+Yokohama,Japan,city,high,all-season,mild,43,3.96
+Sendai,Japan,city,high,all-season,mild,42,3.92
+Himeji,Japan,nature,high,all-season,mild,38,3.97
+Kamakura,Japan,city,high,all-season,mild,37,3.81
+Nagasaki,Japan,city,high,all-season,mild,36,3.95
+Okayama,Japan,city,high,all-season,mild,41,3.9
+Beppu,Japan,city,high,all-season,mild,41,3.97
+Matsumoto,Japan,city,high,all-season,mild,45,4.1
+Ishigaki,Japan,city,high,all-season,mild,35,3.96
+Naoshima,Japan,city,high,all-season,mild,43,3.91
+Koyasan,Japan,city,high,all-season,mild,45,4.04
+Vienna,Austria,historical,high,all-season,mild,100,4.8
+Salzburg,Austria,city,high,all-season,mild,59,4.36
+Innsbruck,Austria,adventure,high,summer,mild,61,4.27
+Graz,Austria,city,high,all-season,mild,57,4.33
+Hallstatt,Austria,city,high,all-season,mild,53,4.01
+Linz,Austria,city,high,all-season,mild,47,3.95
+Zell am See,Austria,city,high,all-season,mild,48,3.94
+Klagenfurt,Austria,historical,high,all-season,mild,45,4.25
+Bregenz,Austria,city,high,all-season,mild,42,4.11
+Villach,Austria,city,high,all-season,mild,39,4.0
+Bad Ischl,Austria,city,high,all-season,mild,40,4.04
+St. Anton am Arlberg,Austria,city,high,all-season,mild,39,3.87
+Kitzbuhel,Austria,city,high,all-season,mild,44,3.89
+Melk,Austria,city,high,all-season,mild,35,3.96
+Krems,Austria,city,high,all-season,mild,43,4.05
+Feldkirch,Austria,city,high,all-season,mild,40,4.07
+Steyr,Austria,city,high,all-season,mild,38,3.93
+Gmunden,Austria,historical,high,all-season,mild,47,4.09
+Eisenstadt,Austria,historical,high,all-season,mild,42,3.98
+Lech,Austria,city,high,all-season,mild,38,3.96
+Athens,Greece,historical,high,all-season,mild,100,4.95
+Santorini,Greece,beach,medium,summer,mild,85,4.53
+Mykonos,Greece,beach,medium,summer,mild,80,4.55
+Crete,Greece,beach,medium,summer,mild,75,4.53
+Rhodes,Greece,beach,medium,summer,mild,78,4.42
+Corfu,Greece,beach,medium,summer,mild,73,4.49
+Thessaloniki,Greece,city,medium,all-season,mild,48,3.96
+Zakynthos,Greece,beach,medium,summer,mild,66,4.41
+Naxos,Greece,beach,medium,summer,mild,67,4.52
+Paros,Greece,beach,medium,summer,mild,67,4.34
+Kos,Greece,beach,medium,summer,mild,62,4.46
+Chania,Greece,beach,medium,summer,mild,65,4.36
+Heraklion,Greece,city,medium,all-season,mild,38,4.05
+Delphi,Greece,nature,medium,all-season,mild,69,4.43
+Meteora,Greece,nature,medium,all-season,mild,59,4.19
+Patras,Greece,city,medium,all-season,mild,43,3.87
+Kalamata,Greece,city,medium,all-season,mild,44,4.05
+Nafplio,Greece,city,medium,all-season,mild,36,3.95
+Skiathos,Greece,beach,medium,summer,mild,64,4.48
+Samos,Greece,beach,medium,summer,mild,60,4.39
+Milos,Greece,beach,medium,summer,mild,64,4.34
+Hydra,Greece,beach,medium,summer,mild,59,4.21
+Spetses,Greece,beach,medium,summer,mild,68,4.4
+Kuala Lumpur,Malaysia,city,medium,all-season,warm,80,4.52
+Penang,Malaysia,beach,medium,all-season,warm,83,4.53
+Langkawi,Malaysia,beach,medium,all-season,warm,76,4.65
+Malacca,Malaysia,city,medium,all-season,warm,51,4.26
+Johor Bahru,Malaysia,city,medium,all-season,warm,54,4.29
+Kota Kinabalu,Malaysia,city,medium,all-season,warm,45,4.18
+Kuching,Malaysia,city,medium,all-season,warm,47,4.12
+Ipoh,Malaysia,beach,medium,all-season,warm,45,4.0
+Cameron Highlands,Malaysia,city,medium,all-season,warm,42,3.87
+Genting Highlands,Malaysia,historical,medium,all-season,warm,44,4.06
+Tioman Island,Malaysia,beach,medium,all-season,warm,66,4.5
+Perhentian Islands,Malaysia,beach,medium,all-season,warm,68,4.45
+Kuantan,Malaysia,city,medium,all-season,warm,35,3.92
+Miri,Malaysia,city,medium,all-season,warm,45,4.03
+Sandakan,Malaysia,city,medium,all-season,warm,44,4.03
+Semporna,Malaysia,beach,medium,all-season,warm,42,3.96
+Redang Island,Malaysia,beach,medium,all-season,warm,69,4.57
+Alor Setar,Malaysia,city,medium,all-season,warm,42,3.93
+Putrajaya,Malaysia,city,medium,all-season,warm,37,3.82
+Seremban,Malaysia,city,medium,all-season,warm,40,3.85
+Lisbon,Portugal,city,high,all-season,mild,100,4.71
+Porto,Portugal,city,high,all-season,mild,98,4.8
+Algarve,Portugal,beach,medium,summer,mild,77,4.6
+Sintra,Portugal,city,medium,all-season,mild,55,4.11
+Faro,Portugal,city,medium,all-season,mild,48,3.94
+Cascais,Portugal,city,medium,all-season,mild,43,3.93
+Lagos,Portugal,city,medium,all-season,mild,50,4.08
+Coimbra,Portugal,city,medium,all-season,mild,41,3.93
+Evora,Portugal,city,medium,all-season,mild,37,3.96
+Braga,Portugal,city,medium,all-season,mild,35,4.01
+Madeira,Portugal,beach,medium,summer,mild,61,4.23
+Funchal,Portugal,city,medium,all-season,mild,42,3.96
+Azores,Portugal,city,medium,all-season,mild,44,3.9
+Ponta Delgada,Portugal,city,medium,all-season,mild,43,4.05
+Guimaraes,Portugal,city,medium,all-season,mild,38,4.03
+Aveiro,Portugal,historical,medium,all-season,mild,39,3.94
+Obidos,Portugal,historical,medium,all-season,mild,42,4.13
+Setubal,Portugal,city,medium,all-season,mild,41,4.08
+Portimao,Portugal,nature,medium,all-season,mild,39,4.01
+Tavira,Portugal,historical,medium,all-season,mild,39,3.99
+Fatima,Portugal,city,medium,all-season,mild,40,3.82
+Nazare,Portugal,city,medium,all-season,mild,44,3.95
+Tomar,Portugal,city,medium,all-season,mild,42,3.87
+Moscow,Russia,city,medium,summer,cold,86,4.47
+Saint Petersburg,Russia,city,medium,summer,cold,55,4.25
+Kazan,Russia,city,medium,summer,cold,60,4.31
+Sochi,Russia,city,medium,summer,cold,53,4.28
+Vladivostok,Russia,city,medium,summer,cold,52,4.24
+Irkutsk,Russia,city,medium,summer,cold,47,3.94
+Nizhny Novgorod,Russia,nature,medium,summer,cold,48,4.25
+Yekaterinburg,Russia,city,medium,summer,cold,40,4.03
+Novosibirsk,Russia,city,medium,summer,cold,39,4.04
+Kaliningrad,Russia,city,medium,summer,cold,38,3.94
+Volgograd,Russia,city,medium,summer,cold,36,4.01
+Suzdal,Russia,city,medium,summer,cold,38,4.08
+Yaroslavl,Russia,city,medium,summer,cold,36,3.9
+Sergiyev Posad,Russia,city,medium,summer,cold,40,4.01
+Rostov-on-Don,Russia,city,medium,summer,cold,43,3.89
+Krasnodar,Russia,city,medium,summer,cold,44,4.0
+Murmansk,Russia,city,medium,summer,cold,40,3.85
+Samara,Russia,city,medium,summer,cold,37,3.81
+Ufa,Russia,city,medium,summer,cold,40,3.91
+Perm,Russia,city,medium,summer,cold,39,4.02
+Lake Baikal,Russia,nature,medium,summer,cold,47,4.14
+Veliky Novgorod,Russia,city,medium,summer,cold,37,3.98
+Central,Hong Kong,city,high,all-season,warm,68,4.31
+Tsim Sha Tsui,Hong Kong,city,high,all-season,warm,62,4.31
+Mong Kok,Hong Kong,city,high,all-season,warm,55,4.15
+Causeway Bay,Hong Kong,beach,high,all-season,warm,60,4.27
+Wan Chai,Hong Kong,city,high,all-season,warm,53,4.04
+Lantau Island,Hong Kong,beach,high,all-season,warm,52,4.25
+Stanley,Hong Kong,city,high,all-season,warm,44,4.12
+Aberdeen,Hong Kong,city,high,all-season,warm,43,4.14
+Repulse Bay,Hong Kong,beach,high,all-season,warm,44,4.0
+Sheung Wan,Hong Kong,city,high,all-season,warm,42,4.1
+Yau Ma Tei,Hong Kong,beach,high,all-season,warm,41,3.9
+North Point,Hong Kong,city,high,all-season,warm,40,4.04
+Sha Tin,Hong Kong,city,high,all-season,warm,38,3.8
+Tai O,Hong Kong,beach,high,all-season,warm,49,4.19
+Sai Kung,Hong Kong,historical,high,all-season,warm,39,3.97
+Cheung Chau,Hong Kong,city,high,all-season,warm,41,4.01
+Lamma Island,Hong Kong,beach,high,all-season,warm,45,4.12
+Discovery Bay,Hong Kong,beach,high,all-season,warm,51,4.03
+Warsaw,Poland,city,medium,all-season,mild,82,4.46
+Krakow,Poland,historical,medium,all-season,mild,77,4.59
+Gdansk,Poland,city,medium,all-season,mild,56,4.15
+Wroclaw,Poland,city,medium,all-season,mild,58,4.35
+Poznan,Poland,city,medium,all-season,mild,45,4.12
+Zakopane,Poland,city,medium,all-season,mild,43,4.1
+Lodz,Poland,city,medium,all-season,mild,41,3.85
+Lublin,Poland,city,medium,all-season,mild,42,4.05
+Torun,Poland,city,medium,all-season,mild,45,4.13
+Szczecin,Poland,city,medium,all-season,mild,38,4.05
+Gdynia,Poland,city,medium,all-season,mild,44,3.88
+Sopot,Poland,city,medium,all-season,mild,36,3.96
+Katowice,Poland,city,medium,all-season,mild,36,4.0
+Bialystok,Poland,city,medium,all-season,mild,36,3.9
+Rzeszow,Poland,nature,medium,all-season,mild,41,4.02
+Czestochowa,Poland,historical,medium,all-season,mild,43,3.97
+Olsztyn,Poland,city,medium,all-season,mild,45,3.92
+Kielce,Poland,city,medium,all-season,mild,42,3.91
+Bydgoszcz,Poland,city,medium,all-season,mild,39,4.02
+Zamosc,Poland,city,medium,all-season,mild,44,3.87
+Malbork,Poland,city,medium,all-season,mild,42,4.11
+Toronto,Canada,city,high,summer,cold,64,4.27
+Vancouver,Canada,city,high,summer,cold,63,4.26
+Montreal,Canada,city,high,summer,cold,54,4.04
+Quebec City,Canada,city,high,summer,cold,55,4.31
+Niagara Falls,Canada,nature,high,summer,cold,66,4.38
+Banff,Canada,nature,high,summer,cold,60,4.37
+Calgary,Canada,city,high,summer,cold,47,4.2
+Ottawa,Canada,city,high,summer,cold,67,4.24
+Victoria,Canada,city,high,summer,cold,44,3.97
+Whistler,Canada,adventure,high,winter,cold,49,4.27
+Edmonton,Canada,historical,high,summer,cold,42,4.09
+Halifax,Canada,nature,high,summer,cold,43,4.2
+Winnipeg,Canada,city,high,summer,cold,42,3.88
+St. John's,Canada,city,high,summer,cold,36,3.98
+Kelowna,Canada,city,high,summer,cold,44,3.92
+Jasper,Canada,nature,high,summer,cold,52,4.14
+Tofino,Canada,city,high,summer,cold,37,3.97
+Regina,Canada,city,high,summer,cold,40,3.97
+Saskatoon,Canada,city,high,summer,cold,45,3.9
+Charlottetown,Canada,historical,high,summer,cold,46,4.2
+Yellowknife,Canada,historical,high,summer,cold,42,3.95
+Whitehorse,Canada,city,high,summer,cold,39,3.93
+Amsterdam,Netherlands,city,high,all-season,mild,100,4.83
+Rotterdam,Netherlands,city,high,all-season,mild,61,4.31
+The Hague,Netherlands,city,high,all-season,mild,56,4.08
+Utrecht,Netherlands,city,high,all-season,mild,58,4.25
+Maastricht,Netherlands,city,high,all-season,mild,54,4.11
+Eindhoven,Netherlands,city,high,all-season,mild,46,4.06
+Delft,Netherlands,historical,high,all-season,mild,55,4.39
+Leiden,Netherlands,city,high,all-season,mild,43,4.03
+Haarlem,Netherlands,city,high,all-season,mild,43,3.89
+Groningen,Netherlands,city,high,all-season,mild,45,3.94
+Arnhem,Netherlands,city,high,all-season,mild,45,4.08
+Breda,Netherlands,city,high,all-season,mild,40,3.83
+Nijmegen,Netherlands,city,high,all-season,mild,36,3.92
+Gouda,Netherlands,city,high,all-season,mild,40,3.85
+Volendam,Netherlands,city,high,all-season,mild,39,3.98
+Giethoorn,Netherlands,city,high,all-season,mild,44,4.08
+Alkmaar,Netherlands,city,high,all-season,mild,39,3.83
+Zwolle,Netherlands,city,high,all-season,mild,45,4.17
+Tilburg,Netherlands,city,high,all-season,mild,43,4.1
+Den Bosch,Netherlands,historical,high,all-season,mild,41,3.91
+Amersfoort,Netherlands,city,high,all-season,mild,42,3.91
+Zandvoort,Netherlands,city,high,all-season,mild,36,3.88
+Ho Chi Minh City,Vietnam,city,low,all-season,warm,97,4.81
+Hanoi,Vietnam,city,low,all-season,warm,100,4.66
+Da Nang,Vietnam,beach,low,all-season,warm,81,4.59
+Hoi An,Vietnam,city,low,all-season,warm,51,4.24
+Nha Trang,Vietnam,beach,low,all-season,warm,76,4.55
+Phu Quoc,Vietnam,beach,low,all-season,warm,73,4.54
+Hue,Vietnam,city,low,all-season,warm,44,4.02
+Ha Long Bay,Vietnam,beach,low,all-season,warm,50,4.08
+Sapa,Vietnam,city,low,all-season,warm,44,4.1
+Dalat,Vietnam,city,low,all-season,warm,39,3.89
+Mui Ne,Vietnam,beach,low,all-season,warm,49,4.18
+Can Tho,Vietnam,nature,low,all-season,warm,42,4.06
+Vung Tau,Vietnam,city,low,all-season,warm,36,3.8
+Ninh Binh,Vietnam,city,low,all-season,warm,40,3.92
+Ha Giang,Vietnam,city,low,all-season,warm,37,4.01
+Quy Nhon,Vietnam,city,low,all-season,warm,42,3.9
+Phong Nha,Vietnam,city,low,all-season,warm,42,4.13
+Mai Chau,Vietnam,city,low,all-season,warm,43,4.04
+Con Dao,Vietnam,city,low,all-season,warm,42,4.07
+Dong Hoi,Vietnam,city,low,all-season,warm,36,3.78
+Delhi,India,city,low,all-season,warm,67,4.34
+Mumbai,India,city,low,all-season,warm,57,4.1
+Agra,India,city,low,all-season,warm,57,4.21
+Jaipur,India,city,low,all-season,warm,53,4.28
+Goa,India,city,low,all-season,warm,49,4.08
+Varanasi,India,city,low,all-season,warm,52,4.1
+Kolkata,India,city,low,all-season,warm,49,4.09
+Bangalore,India,city,low,all-season,warm,48,4.11
+Chennai,India,beach,low,all-season,warm,42,4.09
+Udaipur,India,city,low,all-season,warm,40,3.99
+Hyderabad,India,beach,low,all-season,warm,43,4.06
+Kerala,India,city,low,all-season,warm,35,3.78
+Rishikesh,India,beach,low,all-season,warm,49,4.22
+Amritsar,India,city,low,all-season,warm,39,4.08
+Jodhpur,India,beach,low,all-season,warm,43,3.98
+Shimla,India,nature,low,all-season,warm,48,4.28
+Manali,India,city,low,all-season,warm,39,3.99
+Pune,India,city,low,all-season,warm,37,3.93
+Darjeeling,India,historical,low,all-season,warm,42,4.14
+Mysore,India,beach,low,all-season,warm,46,4.0
+Hampi,India,city,low,all-season,warm,36,3.79
+Jaisalmer,India,historical,low,all-season,warm,43,3.97
+Kochi,India,city,low,all-season,warm,43,3.96
+Munnar,India,city,low,all-season,warm,41,3.88
+Seoul,South Korea,city,high,all-season,mild,100,4.75
+Busan,South Korea,city,high,all-season,mild,100,4.93
+Jeju City,South Korea,city,medium,all-season,mild,60,4.3
+Incheon,South Korea,city,medium,all-season,mild,58,4.31
+Gyeongju,South Korea,city,medium,all-season,mild,51,4.24
+Daegu,South Korea,city,medium,all-season,mild,43,4.14
+Daejeon,South Korea,city,medium,all-season,mild,49,4.0
+Suwon,South Korea,city,medium,all-season,mild,47,4.01
+Jeonju,South Korea,city,medium,all-season,mild,40,3.85
+Pyeongchang,South Korea,city,medium,all-season,mild,40,3.89
+Gangneung,South Korea,city,medium,all-season,mild,43,3.92
+Sokcho,South Korea,city,medium,all-season,mild,39,3.84
+Andong,South Korea,city,medium,all-season,mild,38,3.82
+Yeosu,South Korea,city,medium,all-season,mild,44,3.99
+Ulsan,South Korea,city,medium,all-season,mild,38,4.0
+Gwangju,South Korea,city,medium,all-season,mild,38,3.85
+Chuncheon,South Korea,historical,medium,all-season,mild,39,4.1
+Seogwipo,South Korea,city,medium,all-season,mild,35,3.91
+Pohang,South Korea,city,medium,all-season,mild,35,3.9
+Tongyeong,South Korea,city,medium,all-season,mild,44,3.88
+Dubrovnik,Croatia,city,medium,all-season,mild,67,4.46
+Split,Croatia,city,medium,all-season,mild,61,4.39
+Zagreb,Croatia,city,medium,all-season,mild,77,4.35
+Hvar,Croatia,city,medium,all-season,mild,54,4.18
+Zadar,Croatia,city,medium,all-season,mild,54,4.15
+Rovinj,Croatia,city,medium,all-season,mild,48,4.09
+Pula,Croatia,historical,medium,all-season,mild,46,4.22
+Sibenik,Croatia,city,medium,all-season,mild,45,4.0
+Trogir,Croatia,city,medium,all-season,mild,45,4.09
+Korcula,Croatia,city,medium,all-season,mild,40,3.88
+Plitvice Lakes,Croatia,nature,medium,all-season,mild,60,4.24
+Makarska,Croatia,city,medium,all-season,mild,36,3.89
+Rijeka,Croatia,city,medium,all-season,mild,40,3.85
+Opatija,Croatia,city,medium,all-season,mild,39,4.05
+Porec,Croatia,city,medium,all-season,mild,44,4.03
+Varazdin,Croatia,nature,medium,all-season,mild,43,3.97
+Osijek,Croatia,city,medium,all-season,mild,35,4.02
+Brac,Croatia,city,medium,all-season,mild,45,4.1
+Vis,Croatia,city,medium,all-season,mild,37,4.05
+Krk,Croatia,nature,medium,all-season,mild,38,3.97
+Budapest,Hungary,historical,high,all-season,mild,100,4.77
+Debrecen,Hungary,city,medium,all-season,mild,58,4.3
+Eger,Hungary,city,medium,all-season,mild,52,4.18
+Szeged,Hungary,city,medium,all-season,mild,55,4.2
+Pecs,Hungary,city,medium,all-season,mild,54,4.03
+Gyor,Hungary,city,medium,all-season,mild,53,4.24
+Siofok,Hungary,city,medium,all-season,mild,49,4.17
+Tokaj,Hungary,city,medium,all-season,mild,43,3.89
+Sopron,Hungary,city,medium,all-season,mild,43,4.07
+Keszthely,Hungary,city,medium,all-season,mild,43,3.98
+Miskolc,Hungary,nature,medium,all-season,mild,40,4.0
+Balatonfured,Hungary,city,medium,all-season,mild,39,3.89
+Visegrad,Hungary,city,medium,all-season,mild,45,4.15
+Esztergom,Hungary,city,medium,all-season,mild,38,3.81
+Heviz,Hungary,city,medium,all-season,mild,43,4.06
+Vac,Hungary,city,medium,all-season,mild,45,4.01
+Holloko,Hungary,city,medium,all-season,mild,37,3.77
+Kecskemet,Hungary,city,medium,all-season,mild,43,3.97
+Tata,Hungary,city,medium,all-season,mild,35,4.02
+Tapolca,Hungary,city,medium,all-season,mild,40,3.82
+Dubai,UAE,city,high,winter,warm,100,4.83
+Abu Dhabi,UAE,city,medium,winter,warm,76,4.34
+Sharjah,UAE,city,medium,winter,warm,60,4.16
+Ras Al Khaimah,UAE,city,medium,winter,warm,50,4.11
+Fujairah,UAE,city,medium,winter,warm,54,4.26
+Ajman,UAE,city,medium,winter,warm,49,4.06
+Umm Al Quwain,UAE,city,medium,winter,warm,51,4.09
+Al Ain,UAE,city,medium,winter,warm,41,4.03
+Hatta,UAE,nature,medium,winter,warm,39,3.93
+Khor Fakkan,UAE,city,medium,winter,warm,45,4.09
+Jebel Jais,UAE,beach,medium,winter,warm,51,4.22
+Palm Jumeirah,UAE,beach,medium,winter,warm,42,4.05
+Yas Island,UAE,beach,medium,winter,warm,62,4.47
+Saadiyat Island,UAE,beach,medium,winter,warm,69,4.55
+Deira,UAE,beach,medium,winter,warm,43,3.99
+Bur Dubai,UAE,city,medium,winter,warm,37,3.8
+Al Barsha,UAE,city,medium,winter,warm,41,3.9
+Downtown Dubai,UAE,city,medium,winter,warm,44,3.9
+Bali,Indonesia,beach,low,all-season,warm,90,4.58
+Jakarta,Indonesia,city,low,all-season,warm,76,4.47
+Yogyakarta,Indonesia,city,low,all-season,warm,56,4.08
+Bandung,Indonesia,city,low,all-season,warm,49,3.96
+Surabaya,Indonesia,city,low,all-season,warm,45,3.95
+Lombok,Indonesia,beach,low,all-season,warm,72,4.61
+Komodo Island,Indonesia,beach,low,all-season,warm,71,4.38
+Medan,Indonesia,city,low,all-season,warm,40,3.97
+Semarang,Indonesia,city,low,all-season,warm,41,3.86
+Makassar,Indonesia,city,low,all-season,warm,36,3.9
+Ubud,Indonesia,city,low,all-season,warm,39,4.02
+Kuta,Indonesia,historical,low,all-season,warm,43,4.0
+Seminyak,Indonesia,city,low,all-season,warm,37,3.84
+Nusa Penida,Indonesia,city,low,all-season,warm,36,3.79
+Gili Islands,Indonesia,beach,low,all-season,warm,64,4.48
+Raja Ampat,Indonesia,city,low,all-season,warm,39,3.85
+Solo,Indonesia,beach,low,all-season,warm,47,4.05
+Malang,Indonesia,city,low,all-season,warm,37,4.05
+Batam,Indonesia,beach,low,all-season,warm,49,4.0
+Flores,Indonesia,nature,low,all-season,warm,40,4.13
+Marina Bay,Singapore,beach,high,all-season,warm,76,4.39
+Sentosa Island,Singapore,beach,high,all-season,warm,61,4.38
+Orchard Road,Singapore,city,high,all-season,warm,61,4.37
+Chinatown,Singapore,city,high,all-season,warm,56,4.3
+Little India,Singapore,city,high,all-season,warm,55,4.06
+Kampong Glam,Singapore,city,high,all-season,warm,53,4.04
+Clarke Quay,Singapore,beach,high,all-season,warm,57,4.19
+Bugis,Singapore,city,high,all-season,warm,43,4.14
+Jurong East,Singapore,city,high,all-season,warm,35,3.98
+Changi,Singapore,beach,high,all-season,warm,49,4.05
+Tiong Bahru,Singapore,beach,high,all-season,warm,47,4.09
+Geylang,Singapore,city,high,all-season,warm,40,3.99
+Katong,Singapore,city,high,all-season,warm,44,4.01
+Punggol,Singapore,historical,high,all-season,warm,43,4.12
+Serangoon,Singapore,beach,high,all-season,warm,42,3.97
+Clementi,Singapore,city,high,all-season,warm,42,3.9
+Bedok,Singapore,city,high,all-season,warm,44,4.04
+Tampines,Singapore,city,high,all-season,warm,37,3.87
+Prague,Czechia,historical,high,all-season,mild,100,4.82
+Cesky Krumlov,Czechia,city,medium,all-season,mild,61,4.35
+Karlovy Vary,Czechia,city,medium,all-season,mild,54,4.04
+Brno,Czechia,city,medium,all-season,mild,54,4.08
+Plzen,Czechia,city,medium,all-season,mild,49,4.03
+Kutna Hora,Czechia,city,medium,all-season,mild,43,4.07
+Olomouc,Czechia,city,medium,all-season,mild,47,4.19
+Liberec,Czechia,city,medium,all-season,mild,41,3.98
+Ceske Budejovice,Czechia,city,medium,all-season,mild,36,3.88
+Telc,Czechia,nature,medium,all-season,mild,40,4.06
+Mikulov,Czechia,city,medium,all-season,mild,40,3.86
+Ostrava,Czechia,city,medium,all-season,mild,45,4.09
+Zlin,Czechia,historical,medium,all-season,mild,45,4.13
+Tabor,Czechia,nature,medium,all-season,mild,38,4.09
+Marianske Lazne,Czechia,city,medium,all-season,mild,41,4.09
+Lednice,Czechia,historical,medium,all-season,mild,40,3.9
+Hradec Kralove,Czechia,historical,medium,all-season,mild,49,4.27
+Pardubice,Czechia,city,medium,all-season,mild,36,3.79
+Znojmo,Czechia,city,medium,all-season,mild,35,3.94
+Trebic,Czechia,city,medium,all-season,mild,45,4.18
+Mecca,Saudi Arabia,city,medium,winter,warm,61,4.38
+Medina,Saudi Arabia,city,medium,winter,warm,58,4.24
+Riyadh,Saudi Arabia,city,medium,winter,warm,75,4.45
+Jeddah,Saudi Arabia,city,medium,winter,warm,58,4.28
+Dammam,Saudi Arabia,city,medium,winter,warm,47,4.16
+Al Ula,Saudi Arabia,city,medium,winter,warm,49,4.2
+Taif,Saudi Arabia,historical,medium,winter,warm,46,4.25
+Abha,Saudi Arabia,city,medium,winter,warm,40,4.02
+Tabuk,Saudi Arabia,city,medium,winter,warm,40,3.99
+Khobar,Saudi Arabia,beach,medium,winter,warm,43,3.93
+Yanbu,Saudi Arabia,city,medium,winter,warm,38,3.8
+Jizan,Saudi Arabia,city,medium,winter,warm,38,3.79
+Hail,Saudi Arabia,beach,medium,winter,warm,47,4.08
+Najran,Saudi Arabia,nature,medium,winter,warm,41,3.97
+Al Bahah,Saudi Arabia,historical,medium,winter,warm,41,4.1
+Buraydah,Saudi Arabia,city,medium,winter,warm,36,3.91
+Al Jubail,Saudi Arabia,city,medium,winter,warm,40,4.05
+Diriyah,Saudi Arabia,beach,medium,winter,warm,51,4.28
+Hofuf,Saudi Arabia,city,medium,winter,warm,43,4.12
+Al Wajh,Saudi Arabia,city,medium,winter,warm,45,3.89
+Cairo,Egypt,historical,low,winter,warm,100,4.83
+Giza,Egypt,historical,low,winter,warm,76,4.51
+Luxor,Egypt,historical,low,winter,warm,78,4.64
+Aswan,Egypt,city,low,winter,warm,55,4.17
+Hurghada,Egypt,city,low,winter,warm,54,4.11
+Sharm El Sheikh,Egypt,city,low,winter,warm,44,4.02
+Alexandria,Egypt,city,low,winter,warm,46,3.91
+Dahab,Egypt,city,low,winter,warm,42,3.94
+Marsa Alam,Egypt,beach,low,winter,warm,46,3.99
+Siwa Oasis,Egypt,historical,low,winter,warm,43,4.14
+Port Said,Egypt,beach,low,winter,warm,43,3.99
+El Alamein,Egypt,beach,low,winter,warm,44,3.96
+Taba,Egypt,city,low,winter,warm,37,3.99
+Nuweiba,Egypt,city,low,winter,warm,41,4.12
+Fayoum,Egypt,historical,low,winter,warm,46,4.25
+Ismailia,Egypt,city,low,winter,warm,43,4.09
+Suez,Egypt,city,low,winter,warm,39,3.93
+Minya,Egypt,nature,low,winter,warm,46,4.17
+Sohag,Egypt,city,low,winter,warm,43,3.92
+Qena,Egypt,beach,low,winter,warm,41,4.01
+Marrakech,Morocco,beach,low,winter,warm,91,4.84
+Casablanca,Morocco,city,low,winter,warm,63,4.21
+Fes,Morocco,city,low,winter,warm,52,4.26
+Tangier,Morocco,city,low,winter,warm,54,4.16
+Chefchaouen,Morocco,city,low,winter,warm,48,4.15
+Rabat,Morocco,city,low,winter,warm,64,4.37
+Agadir,Morocco,city,low,winter,warm,46,4.1
+Essaouira,Morocco,beach,low,winter,warm,54,4.33
+Meknes,Morocco,city,low,winter,warm,39,3.83
+Ouarzazate,Morocco,city,low,winter,warm,39,3.96
+Tetouan,Morocco,city,low,winter,warm,43,4.04
+Merzouga,Morocco,beach,low,winter,warm,47,4.01
+El Jadida,Morocco,city,low,winter,warm,38,3.84
+Asilah,Morocco,beach,low,winter,warm,43,3.94
+Ifrane,Morocco,city,low,winter,warm,44,3.88
+Taroudant,Morocco,nature,low,winter,warm,47,4.06
+Safi,Morocco,city,low,winter,warm,36,4.05
+Nador,Morocco,beach,low,winter,warm,50,4.27
+Kenitra,Morocco,city,low,winter,warm,44,4.0
+Al Hoceima,Morocco,city,low,winter,warm,39,3.96
+Zurich,Switzerland,city,high,all-season,mild,61,4.26
+Geneva,Switzerland,city,high,all-season,mild,62,4.16
+Lucerne,Switzerland,city,high,all-season,mild,58,4.23
+Interlaken,Switzerland,adventure,high,summer,mild,61,4.4
+Zermatt,Switzerland,adventure,high,summer,mild,57,4.14
+Bern,Switzerland,city,high,all-season,mild,68,4.46
+Basel,Switzerland,city,high,all-season,mild,47,4.13
+Lausanne,Switzerland,city,high,all-season,mild,43,3.98
+Lugano,Switzerland,city,high,all-season,mild,39,4.08
+Montreux,Switzerland,nature,high,all-season,mild,46,4.14
+Grindelwald,Switzerland,city,high,all-season,mild,38,3.86
+St. Moritz,Switzerland,historical,high,all-season,mild,44,4.21
+Davos,Switzerland,city,high,all-season,mild,39,4.06
+Thun,Switzerland,city,high,all-season,mild,42,3.96
+Chur,Switzerland,nature,high,all-season,mild,41,3.97
+Appenzell,Switzerland,city,high,all-season,mild,36,4.05
+Fribourg,Switzerland,city,high,all-season,mild,40,3.85
+Neuchatel,Switzerland,city,high,all-season,mild,36,3.93
+Schaffhausen,Switzerland,city,high,all-season,mild,44,4.12
+Sion,Switzerland,city,high,all-season,mild,45,4.08
+Copenhagen,Denmark,city,high,summer,cold,81,4.67
+Aarhus,Denmark,city,high,summer,cold,60,4.19
+Odense,Denmark,city,high,summer,cold,60,4.22
+Aalborg,Denmark,city,high,summer,cold,58,4.08
+Billund,Denmark,city,high,summer,cold,48,4.17
+Roskilde,Denmark,city,high,summer,cold,52,4.04
+Skagen,Denmark,city,high,summer,cold,45,3.92
+Helsingor,Denmark,city,high,summer,cold,39,4.0
+Esbjerg,Denmark,city,high,summer,cold,44,4.0
+Ribe,Denmark,city,high,summer,cold,45,4.03
+Kolding,Denmark,nature,high,summer,cold,44,4.0
+Vejle,Denmark,city,high,summer,cold,43,4.03
+Herning,Denmark,historical,high,summer,cold,47,4.16
+Randers,Denmark,city,high,summer,cold,37,3.98
+Frederiksberg,Denmark,city,high,summer,cold,44,4.06
+Bornholm,Denmark,city,high,summer,cold,39,4.09
+Horsens,Denmark,nature,high,summer,cold,38,4.07
+Silkeborg,Denmark,city,high,summer,cold,39,3.87
+Viborg,Denmark,historical,high,summer,cold,49,4.22
+Sonderborg,Denmark,city,high,summer,cold,37,3.93
+Dublin,Ireland,city,high,all-season,mild,87,4.74
+Cork,Ireland,city,high,all-season,mild,64,4.27
+Galway,Ireland,city,high,all-season,mild,54,4.26
+Limerick,Ireland,city,high,all-season,mild,55,4.18
+Killarney,Ireland,city,high,all-season,mild,49,4.17
+Kilkenny,Ireland,city,high,all-season,mild,44,4.15
+Waterford,Ireland,city,high,all-season,mild,50,4.12
+Dingle,Ireland,city,high,all-season,mild,49,4.14
+Belfast,Ireland,city,high,all-season,mild,40,4.05
+Derry,Ireland,nature,high,all-season,mild,40,3.95
+Sligo,Ireland,historical,high,all-season,mild,46,4.11
+Westport,Ireland,city,high,all-season,mild,45,4.17
+Athlone,Ireland,historical,high,all-season,mild,43,4.17
+Tralee,Ireland,historical,high,all-season,mild,44,4.19
+Bray,Ireland,historical,high,all-season,mild,40,4.15
+Drogheda,Ireland,city,high,all-season,mild,43,3.87
+Dundalk,Ireland,city,high,all-season,mild,42,3.99
+Wexford,Ireland,city,high,all-season,mild,37,3.98
+Ennis,Ireland,city,high,all-season,mild,40,3.94
+Cobh,Ireland,city,high,all-season,mild,45,4.06
+Brussels,Belgium,city,high,all-season,mild,81,4.4
+Bruges,Belgium,city,high,all-season,mild,57,4.24
+Ghent,Belgium,city,high,all-season,mild,54,4.21
+Antwerp,Belgium,city,high,all-season,mild,58,4.26
+Leuven,Belgium,city,high,all-season,mild,53,4.01
+Mechelen,Belgium,city,high,all-season,mild,44,4.03
+Liege,Belgium,city,high,all-season,mild,46,3.93
+Namur,Belgium,city,high,all-season,mild,43,4.1
+Ostend,Belgium,city,high,all-season,mild,43,4.03
+Dinant,Belgium,city,high,all-season,mild,40,4.07
+Mons,Belgium,nature,high,all-season,mild,48,4.25
+Ypres,Belgium,historical,high,all-season,mild,39,4.1
+Charleroi,Belgium,nature,high,all-season,mild,44,3.98
+Tournai,Belgium,nature,high,all-season,mild,42,4.1
+Kortrijk,Belgium,nature,high,all-season,mild,46,4.15
+Hasselt,Belgium,city,high,all-season,mild,42,3.95
+Genk,Belgium,city,high,all-season,mild,44,3.99
+Spa,Belgium,city,high,all-season,mild,36,3.77
+Bastogne,Belgium,historical,high,all-season,mild,47,4.17
+Knokke-Heist,Belgium,city,high,all-season,mild,40,3.97
+Rio de Janeiro,Brazil,city,high,all-season,warm,100,4.8
+Sao Paulo,Brazil,city,high,all-season,warm,98,4.68
+Salvador,Brazil,city,medium,all-season,warm,53,4.17
+Florianopolis,Brazil,city,medium,all-season,warm,55,4.31
+Foz do Iguacu,Brazil,city,medium,all-season,warm,45,4.01
+Brasilia,Brazil,city,medium,all-season,warm,51,4.24
+Manaus,Brazil,city,medium,all-season,warm,51,4.16
+Recife,Brazil,historical,medium,all-season,warm,52,4.27
+Fortaleza,Brazil,city,medium,all-season,warm,35,3.78
+Belo Horizonte,Brazil,beach,medium,all-season,warm,46,4.23
+Curitiba,Brazil,beach,medium,all-season,warm,48,4.0
+Natal,Brazil,city,medium,all-season,warm,38,3.83
+Gramado,Brazil,city,medium,all-season,warm,44,4.16
+Paraty,Brazil,beach,medium,all-season,warm,42,4.19
+Buzios,Brazil,beach,medium,all-season,warm,50,4.04
+Porto Alegre,Brazil,city,medium,all-season,warm,39,4.01
+Jericoacoara,Brazil,beach,medium,all-season,warm,47,4.17
+Olinda,Brazil,city,medium,all-season,warm,36,3.84
+Ouro Preto,Brazil,city,medium,all-season,warm,44,3.99
+Bonito,Brazil,city,medium,all-season,warm,45,4.18
+Cape Town,South Africa,beach,high,all-season,warm,100,4.84
+Johannesburg,South Africa,city,medium,all-season,warm,63,4.14
+Durban,South Africa,city,medium,all-season,warm,55,4.13
+Pretoria,South Africa,city,medium,all-season,warm,78,4.44
+Kruger National Park,South Africa,nature,medium,all-season,warm,65,4.28
+Port Elizabeth,South Africa,city,medium,all-season,warm,51,3.98
+Stellenbosch,South Africa,city,medium,all-season,warm,47,4.09
+Knysna,South Africa,city,medium,all-season,warm,47,4.0
+Hermanus,South Africa,beach,medium,all-season,warm,46,4.08
+Mossel Bay,South Africa,beach,medium,all-season,warm,46,4.09
+Bloemfontein,South Africa,nature,medium,all-season,warm,38,4.09
+East London,South Africa,beach,medium,all-season,warm,43,4.05
+George,South Africa,city,medium,all-season,warm,39,3.93
+Oudtshoorn,South Africa,beach,medium,all-season,warm,41,4.17
+Soweto,South Africa,nature,medium,all-season,warm,43,4.15
+Kimberley,South Africa,historical,medium,all-season,warm,42,4.13
+Polokwane,South Africa,beach,medium,all-season,warm,41,4.11
+Nelspruit,South Africa,beach,medium,all-season,warm,41,4.1
+Paarl,South Africa,city,medium,all-season,warm,43,3.99
+Franschhoek,South Africa,nature,medium,all-season,warm,45,4.18
+Sydney,Australia,city,high,all-season,warm,63,4.34
+Melbourne,Australia,city,high,all-season,warm,57,4.07
+Brisbane,Australia,city,high,all-season,warm,56,4.04
+Perth,Australia,city,high,all-season,warm,53,4.06
+Adelaide,Australia,city,high,all-season,warm,46,3.97
+Gold Coast,Australia,beach,high,all-season,warm,52,4.2
+Cairns,Australia,city,high,all-season,warm,42,4.02
+Canberra,Australia,city,high,all-season,warm,59,4.21
+Hobart,Australia,city,high,all-season,warm,39,4.09
+Darwin,Australia,city,high,all-season,warm,45,4.12
+Alice Springs,Australia,city,high,all-season,warm,43,4.01
+Byron Bay,Australia,beach,high,all-season,warm,41,3.99
+Noosa,Australia,city,high,all-season,warm,45,4.0
+Broome,Australia,city,high,all-season,warm,43,3.87
+Newcastle,Australia,beach,high,all-season,warm,50,4.28
+Geelong,Australia,beach,high,all-season,warm,48,4.22
+Wollongong,Australia,city,high,all-season,warm,39,3.99
+Townsville,Australia,nature,high,all-season,warm,47,4.22
+Launceston,Australia,beach,high,all-season,warm,48,4.18
+Toowoomba,Australia,beach,high,all-season,warm,50,4.03
+Tunis,Tunisia,city,low,winter,warm,81,4.57
+Hammamet,Tunisia,city,low,winter,warm,65,4.36
+Sousse,Tunisia,city,low,winter,warm,58,4.35
+Djerba,Tunisia,city,low,winter,warm,49,4.18
+Monastir,Tunisia,city,low,winter,warm,51,4.25
+Sidi Bou Said,Tunisia,city,low,winter,warm,51,4.04
+Kairouan,Tunisia,beach,low,winter,warm,53,4.16
+Tozeur,Tunisia,city,low,winter,warm,48,4.1
+Bizerte,Tunisia,city,low,winter,warm,41,3.99
+Mahdia,Tunisia,city,low,winter,warm,38,3.97
+Tabarka,Tunisia,beach,low,winter,warm,50,4.2
+Nabeul,Tunisia,city,low,winter,warm,45,4.15
+Sfax,Tunisia,city,low,winter,warm,38,3.79
+Gabes,Tunisia,city,low,winter,warm,43,4.13
+Douz,Tunisia,historical,low,winter,warm,44,4.23
+El Jem,Tunisia,beach,low,winter,warm,42,4.13
+Zarzis,Tunisia,beach,low,winter,warm,43,4.14
+Gafsa,Tunisia,city,low,winter,warm,40,3.84
+Matmata,Tunisia,nature,low,winter,warm,44,3.99
+Kelibia,Tunisia,city,low,winter,warm,43,4.08
+Stockholm,Sweden,city,high,summer,cold,90,4.71
+Gothenburg,Sweden,city,high,summer,cold,61,4.26
+Malmo,Sweden,city,high,summer,cold,54,4.04
+Uppsala,Sweden,city,high,summer,cold,52,4.14
+Kiruna,Sweden,city,high,summer,cold,50,4.15
+Visby,Sweden,city,high,summer,cold,43,3.89
+Lund,Sweden,city,high,summer,cold,41,3.87
+Helsingborg,Sweden,city,high,summer,cold,43,4.03
+Linkoping,Sweden,historical,high,summer,cold,43,3.98
+Orebro,Sweden,city,high,summer,cold,42,4.06
+Vasteras,Sweden,city,high,summer,cold,40,3.95
+Norrkoping,Sweden,city,high,summer,cold,40,3.92
+Jonkoping,Sweden,city,high,summer,cold,37,3.89
+Umea,Sweden,city,high,summer,cold,38,3.87
+Gavle,Sweden,city,high,summer,cold,37,4.02
+Kalmar,Sweden,city,high,summer,cold,44,3.9
+Halmstad,Sweden,city,high,summer,cold,41,3.99
+Vaxjo,Sweden,city,high,summer,cold,35,3.97
+Karlstad,Sweden,historical,high,summer,cold,41,4.17
+Falun,Sweden,city,high,summer,cold,39,3.92
+Buenos Aires,Argentina,city,medium,all-season,warm,82,4.53
+Mendoza,Argentina,city,medium,all-season,warm,64,4.29
+Bariloche,Argentina,city,medium,all-season,warm,58,4.29
+Cordoba,Argentina,city,medium,all-season,warm,58,4.18
+Ushuaia,Argentina,city,medium,all-season,warm,53,4.13
+El Calafate,Argentina,city,medium,all-season,warm,51,4.03
+Puerto Iguazu,Argentina,beach,medium,all-season,warm,51,4.11
+Salta,Argentina,city,medium,all-season,warm,40,4.09
+Rosario,Argentina,nature,medium,all-season,warm,38,3.93
+Mar del Plata,Argentina,nature,medium,all-season,warm,39,3.91
+San Miguel de Tucuman,Argentina,city,medium,all-season,warm,36,4.04
+San Martin de los Andes,Argentina,city,medium,all-season,warm,37,3.77
+Jujuy,Argentina,city,medium,all-season,warm,45,3.98
+Puerto Madryn,Argentina,city,medium,all-season,warm,36,4.01
+Neuquen,Argentina,historical,medium,all-season,warm,48,4.09
+La Plata,Argentina,city,medium,all-season,warm,36,3.95
+Villa Carlos Paz,Argentina,city,medium,all-season,warm,41,4.08
+Posadas,Argentina,beach,medium,all-season,warm,42,3.92
+Santa Fe,Argentina,city,medium,all-season,warm,36,3.76
+Trelew,Argentina,historical,medium,all-season,warm,41,3.92
+Manila,Philippines,city,low,all-season,warm,81,4.64
+Boracay,Philippines,beach,low,all-season,warm,87,4.56
+Cebu City,Philippines,city,low,all-season,warm,57,4.08
+Palawan,Philippines,beach,low,all-season,warm,80,4.44
+El Nido,Philippines,city,low,all-season,warm,52,4.09
+Coron,Philippines,city,low,all-season,warm,53,4.16
+Bohol,Philippines,beach,low,all-season,warm,74,4.59
+Davao City,Philippines,city,low,all-season,warm,45,4.12
+Baguio,Philippines,city,low,all-season,warm,44,3.95
+Siargao,Philippines,beach,low,all-season,warm,68,4.28
+Vigan,Philippines,historical,low,all-season,warm,46,4.13
+Tagaytay,Philippines,city,low,all-season,warm,42,3.84
+Puerto Princesa,Philippines,city,low,all-season,warm,35,3.99
+Dumaguete,Philippines,city,low,all-season,warm,39,3.82
+Iloilo City,Philippines,city,low,all-season,warm,36,3.86
+Bacolod,Philippines,nature,low,all-season,warm,42,4.17
+Cagayan de Oro,Philippines,city,low,all-season,warm,45,4.08
+Legazpi,Philippines,city,low,all-season,warm,37,3.99
+Zamboanga,Philippines,city,low,all-season,warm,44,4.1
+General Santos,Philippines,city,low,all-season,warm,37,3.96
+Punta Cana,Dominican Republic,beach,medium,all-season,warm,84,4.67
+Santo Domingo,Dominican Republic,city,medium,all-season,warm,83,4.44
+Puerto Plata,Dominican Republic,city,medium,all-season,warm,58,4.35
+La Romana,Dominican Republic,city,medium,all-season,warm,52,4.2
+Samana,Dominican Republic,city,medium,all-season,warm,45,4.06
+Santiago de los Caballeros,Dominican Republic,city,medium,all-season,warm,43,4.06
+Boca Chica,Dominican Republic,city,medium,all-season,warm,49,4.04
+Juan Dolio,Dominican Republic,beach,medium,all-season,warm,51,4.2
+Cabarete,Dominican Republic,beach,medium,all-season,warm,45,4.23
+Sosua,Dominican Republic,beach,medium,all-season,warm,44,4.07
+Bayahibe,Dominican Republic,city,medium,all-season,warm,41,3.85
+Jarabacoa,Dominican Republic,city,medium,all-season,warm,42,3.89
+Constanza,Dominican Republic,city,medium,all-season,warm,42,3.94
+Las Terrenas,Dominican Republic,beach,medium,all-season,warm,47,4.08
+Higuey,Dominican Republic,city,medium,all-season,warm,40,4.02
+San Pedro de Macoris,Dominican Republic,city,medium,all-season,warm,39,3.8
+Bani,Dominican Republic,beach,medium,all-season,warm,49,4.09
+Barahona,Dominican Republic,historical,medium,all-season,warm,43,4.1
+Montecristi,Dominican Republic,city,medium,all-season,warm,41,3.86
+Pedernales,Dominican Republic,beach,medium,all-season,warm,46,4.25
+Bogota,Colombia,city,low,all-season,warm,62,4.41
+Medellin,Colombia,city,low,all-season,warm,65,4.17
+Cartagena,Colombia,city,low,all-season,warm,55,4.03
+Cali,Colombia,city,low,all-season,warm,48,4.19
+Santa Marta,Colombia,city,low,all-season,warm,54,4.19
+Barranquilla,Colombia,city,low,all-season,warm,45,4.02
+San Andres,Colombia,city,low,all-season,warm,49,3.97
+Salento,Colombia,beach,low,all-season,warm,47,4.02
+Villa de Leyva,Colombia,city,low,all-season,warm,43,3.95
+Popayan,Colombia,nature,low,all-season,warm,43,4.01
+Manizales,Colombia,beach,low,all-season,warm,47,4.07
+Pereira,Colombia,city,low,all-season,warm,43,4.08
+Bucaramanga,Colombia,city,low,all-season,warm,44,3.98
+Guatape,Colombia,city,low,all-season,warm,41,4.04
+Leticia,Colombia,city,low,all-season,warm,39,3.81
+Ipiales,Colombia,beach,low,all-season,warm,48,4.16
+Pasto,Colombia,city,low,all-season,warm,40,3.93
+Villavicencio,Colombia,beach,low,all-season,warm,46,4.21
+Neiva,Colombia,beach,low,all-season,warm,46,4.08
+Armenia,Colombia,historical,low,all-season,warm,48,4.01
+Amman,Jordan,city,medium,winter,warm,80,4.65
+Petra,Jordan,historical,medium,winter,warm,84,4.53
+Wadi Rum,Jordan,city,medium,winter,warm,60,4.12
+Aqaba,Jordan,city,medium,winter,warm,50,3.97
+Dead Sea,Jordan,city,medium,winter,warm,48,4.13
+Jerash,Jordan,city,medium,winter,warm,43,4.09
+Madaba,Jordan,historical,medium,winter,warm,53,4.19
+Irbid,Jordan,city,medium,winter,warm,49,3.98
+Ajloun,Jordan,nature,medium,winter,warm,38,4.12
+Karak,Jordan,city,medium,winter,warm,39,3.8
+Salt,Jordan,historical,medium,winter,warm,48,4.28
+Ma'an,Jordan,city,medium,winter,warm,44,4.0
+Umm Qais,Jordan,city,medium,winter,warm,35,3.98
+Dana,Jordan,city,medium,winter,warm,38,3.79
+Azraq,Jordan,city,medium,winter,warm,39,3.8
+Zarqa,Jordan,city,medium,winter,warm,39,4.03
+Tafilah,Jordan,city,medium,winter,warm,45,4.05
+Shobak,Jordan,beach,medium,winter,warm,41,4.18
+Pella,Jordan,beach,medium,winter,warm,45,4.09
+Mukawir,Jordan,city,medium,winter,warm,44,4.03
+Lima,Peru,city,low,all-season,warm,89,4.56
+Cusco,Peru,adventure,low,summer,warm,70,4.47
+Machu Picchu,Peru,nature,low,all-season,warm,74,4.68
+Arequipa,Peru,city,low,all-season,warm,53,4.02
+Sacred Valley,Peru,nature,low,all-season,warm,56,4.29
+Puno,Peru,city,low,all-season,warm,50,4.16
+Iquitos,Peru,city,low,all-season,warm,48,4.02
+Trujillo,Peru,city,low,all-season,warm,48,4.22
+Paracas,Peru,city,low,all-season,warm,38,3.85
+Nazca,Peru,beach,low,all-season,warm,45,4.09
+Huaraz,Peru,city,low,all-season,warm,39,4.01
+Piura,Peru,city,low,all-season,warm,42,3.98
+Mancora,Peru,beach,low,all-season,warm,43,3.99
+Chiclayo,Peru,city,low,all-season,warm,36,4.05
+Cajamarca,Peru,city,low,all-season,warm,45,3.97
+Ayacucho,Peru,beach,low,all-season,warm,41,4.13
+Huacachina,Peru,city,low,all-season,warm,37,3.96
+Puerto Maldonado,Peru,city,low,all-season,warm,43,4.04
+Tarapoto,Peru,historical,low,all-season,warm,46,4.05
+Tacna,Peru,city,low,all-season,warm,36,4.0
+Oslo,Norway,city,high,summer,cold,90,4.78
+Bergen,Norway,city,high,summer,cold,56,4.11
+Trondheim,Norway,city,high,summer,cold,60,4.37
+Stavanger,Norway,city,high,summer,cold,54,4.2
+Tromso,Norway,city,high,summer,cold,49,4.21
+Lofoten,Norway,city,high,summer,cold,53,4.01
+Alesund,Norway,city,high,summer,cold,45,3.98
+Kristiansand,Norway,city,high,summer,cold,42,4.02
+Drammen,Norway,city,high,summer,cold,36,4.04
+Bodo,Norway,city,high,summer,cold,38,3.88
+Fredrikstad,Norway,city,high,summer,cold,41,3.88
+Haugesund,Norway,city,high,summer,cold,38,3.8
+Sandefjord,Norway,city,high,summer,cold,45,4.14
+Larvik,Norway,city,high,summer,cold,35,3.76
+Molde,Norway,historical,high,summer,cold,42,4.11
+Lillehammer,Norway,city,high,summer,cold,42,4.0
+Hamar,Norway,historical,high,summer,cold,41,4.15
+Alta,Norway,city,high,summer,cold,40,4.11
+Narvik,Norway,historical,high,summer,cold,41,4.19
+Geiranger,Norway,historical,high,summer,cold,43,4.03
+Jerusalem,Israel,historical,high,winter,warm,99,4.81
+Tel Aviv,Israel,city,medium,winter,warm,64,4.39
+Haifa,Israel,city,medium,winter,warm,56,4.06
+Eilat,Israel,city,medium,winter,warm,48,3.94
+Tiberias,Israel,city,medium,winter,warm,47,4.16
+Nazareth,Israel,city,medium,winter,warm,51,4.17
+Dead Sea,Israel,historical,medium,winter,warm,45,4.18
+Acre,Israel,city,medium,winter,warm,48,4.2
+Caesarea,Israel,city,medium,winter,warm,36,3.98
+Safed,Israel,beach,medium,winter,warm,49,4.19
+Beersheba,Israel,city,medium,winter,warm,39,3.95
+Netanya,Israel,city,medium,winter,warm,41,3.92
+Ashdod,Israel,beach,medium,winter,warm,50,4.02
+Herzliya,Israel,city,medium,winter,warm,37,3.95
+Ramat Gan,Israel,city,medium,winter,warm,43,3.92
+Holon,Israel,nature,medium,winter,warm,40,4.08
+Ashkelon,Israel,city,medium,winter,warm,43,4.03
+Bat Yam,Israel,city,medium,winter,warm,35,3.82
+Rehovot,Israel,city,medium,winter,warm,38,4.07
+Jaffa,Israel,historical,medium,winter,warm,45,4.09
+Santiago,Chile,city,medium,all-season,warm,89,4.61
+Valparaiso,Chile,city,medium,all-season,warm,56,4.14
+San Pedro de Atacama,Chile,city,medium,all-season,warm,54,4.14
+Easter Island,Chile,nature,medium,all-season,warm,73,4.41
+Puerto Varas,Chile,city,medium,all-season,warm,46,3.99
+Punta Arenas,Chile,city,medium,all-season,warm,45,4.03
+Vina del Mar,Chile,city,medium,all-season,warm,50,4.15
+Pucon,Chile,city,medium,all-season,warm,44,3.88
+Iquique,Chile,city,medium,all-season,warm,35,3.94
+La Serena,Chile,beach,medium,all-season,warm,49,4.15
+Antofagasta,Chile,beach,medium,all-season,warm,42,4.1
+Concepcion,Chile,city,medium,all-season,warm,43,3.92
+Puerto Montt,Chile,city,medium,all-season,warm,42,3.86
+Valdivia,Chile,beach,medium,all-season,warm,42,4.17
+Castro,Chile,nature,medium,all-season,warm,41,4.13
+Arica,Chile,beach,medium,all-season,warm,42,3.96
+Chillan,Chile,city,medium,all-season,warm,39,3.94
+Temuco,Chile,city,medium,all-season,warm,45,3.96
+Osorno,Chile,city,medium,all-season,warm,45,3.9
+Frutillar,Chile,city,medium,all-season,warm,41,3.87
